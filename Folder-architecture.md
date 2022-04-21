@@ -2,7 +2,7 @@ All code related files are present in the `src` folder. Files present at the roo
 
 The `src` folder and all `feature` folders follow roughly the same pattern, with some exceptions.
 
-### Folder structure:
+### Folder structure
 
 * `[components]` <= global components, shared between features
   * `[ComponentOne]`             <= sub-components for the component 1
