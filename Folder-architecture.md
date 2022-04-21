@@ -1,10 +1,8 @@
-# Folder architecture
-
 All code related files are present in the `src` folder. Files present at the root are either configuration files for the project, icons for the PWA, or documentation.
 
 The `src` folder and all `feature` folders follow roughly the same pattern, with some exceptions.
 
-### Architecture:
+### Folder structure:
 
 * `[components]` <= global components, shared between features
   * `[ComponentOne]`             <= sub-components for the component 1
