@@ -24,4 +24,3 @@ The `src` folder and all `feature` folders follow roughly the same pattern, with
 * **App.tsx**  <= wrap the `Router` in the global context providers, such as i18n, theme and the modal provider
 * **main.tsx**  <= render the `App` and the `BrowserRouter` from `react-router-dom` in the `root` div
 * **Router.tsx**  <= export the `Router` component and the `routes`
-
