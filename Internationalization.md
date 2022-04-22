@@ -23,7 +23,7 @@ LinguiJS uses Babel [macros](https://lingui.js.org/ref/macro.html) to manage tra
 
 You can basically use it by putting the text to translate inside a `<Trans>` macro. You can put an optional `id` parameter in the macro if you do not want the full string to be used as the message ID.
 
-```ts
+```jsx
 <Button>
   <Trans id="home.button">
     This string will be extracted in the messages.po
