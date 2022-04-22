@@ -1,0 +1,1 @@
+We need this documentation to help you! If you have a suggestion, don't hesitate to contact a collaborator or come on the [Discord](https://discord.gg/hSev5x4g)!
