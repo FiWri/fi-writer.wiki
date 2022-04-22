@@ -11,7 +11,7 @@ The main concepts are:
 
 You first need to import the JSX pragma at the top of your component's file: `/** @jsxImportSource theme-ui */ // we need to import the JSX pragma`. You can then use the `sx` prop in your component. This props works similarly to the `css` prop in emotion but can use theme variables. See the [documenation](https://theme-ui.com/sx-prop) to learn more about it.
 
-```tsx
+```jsx
 /** @jsxImportSource theme-ui */ // we need to import the JSX pragma
 
 <Component 
