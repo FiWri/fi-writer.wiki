@@ -6,3 +6,4 @@ To navigate the documentation, you can either use this table of contents or the 
 
 - [[Folder architecture]]
 - [[Internationalization]]
+- [[Theming]]
